@@ -1,6 +1,3 @@
-## **Git Flow**
-
----
 ### Prerequisite
 
 切到dev分支 `git checkout dev`
