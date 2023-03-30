@@ -2,8 +2,10 @@
 
 ### 🚀 **Git Branch Rule**
 
-(description && link)
+branch 的規則 <br>
+[Link](https://github.com/alnwangchi/Shozzle/wiki/Git-Branch-Rule)
 
 ### 🚀 **Git Flow**
 
-(description && link)
+git 的規則 <br>
+[Link](https://github.com/alnwangchi/Shozzle/wiki/Git-Flow)
