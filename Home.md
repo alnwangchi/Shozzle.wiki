@@ -4,6 +4,9 @@
 
 branch 的規則 <br>
 
+### 🚀 **Git Commit Rule**
+
+commit 的規則 <br>
 
 ### 🚀 **Git Flow** ([Link](https://github.com/alnwangchi/Shozzle/wiki/Git-Flow))
 
