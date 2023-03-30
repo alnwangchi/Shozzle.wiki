@@ -1,5 +1,6 @@
 ## **Git Branch Rule**
 
+```
 main
  ├── dev
  │    ├── feat
@@ -15,3 +16,4 @@ main
  │    └── 
  │
  └── hotfix
+```
