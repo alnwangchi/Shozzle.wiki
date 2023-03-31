@@ -29,3 +29,17 @@
 **13. 進到vim後下 `:wq`，然後按`Enter`** <br>
 **14. 再push到remote `git push -f`** <br>
 
+---
+> ### Git 超快速作弊法
+
+找到root的`.gitconfig`檔案，然後在檔案最後面加上下面指令:
+```
+[alias]
+    ck = checkout
+    ci = commit
+    br = branch
+    st = status
+    rb = rebase
+    pd = !git checkout dev && git pull && git checkout -
+```
+這樣以後就不用打勒勒長的指令了 (ex: 如果要切換分支就可以打`git ck {分支名}`)
