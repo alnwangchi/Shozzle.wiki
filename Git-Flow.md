@@ -1,6 +1,6 @@
 ### Git Flow Diagram
 
-<img src="https://i.imgur.com/xWxvh4f.png" title="source: imgur.com" />
+<img src="https://i.imgur.com/BCQXNkU.png" title="source: imgur.com" />
 
 ### Prerequisite
 
