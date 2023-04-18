@@ -1,3 +1,7 @@
+### Git Flow Diagram
+
+<img src="https://i.imgur.com/xWxvh4f.png" title="source: imgur.com" />
+
 ### Prerequisite
 
 切到dev分支 `git checkout dev`
